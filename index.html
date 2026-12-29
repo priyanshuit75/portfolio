@@ -1,0 +1,339 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Priyanshu Kumar — Game Developer Portfolio</title>
+  <meta name="description" content="Solo game developer building playable 2D and 3D prototypes in Unreal Engine 5.7. Explore Deadspan, City Rush, SkyTrek 2D, and Pier Hopper." />
+  <meta property="og:title" content="Priyanshu Kumar — Game Developer Portfolio" />
+  <meta property="og:description" content="Unreal Engine 5.7 solo developer portfolio featuring Windows & Android prototypes on itch.io." />
+  <meta property="og:type" content="website" />
+  <meta property="og:image" content="https://img.itch.zone/aW1nLzM0NTg0NjI5LnBuZw==/original/acuqBR.png" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500;600&family=Space+Grotesk:wght@500;600;700&display=swap" rel="stylesheet" />
+  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='16' fill='%230f1226'/%3E%3Cpath d='M18 44V20h14c7 0 12 4 12 10s-5 10-12 10h-6v4h-8zm8-12h6c2.5 0 4-1 4-2.5S34.5 27 32 27h-6v5z' fill='%23ffb703'/%3E%3C/svg%3E" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <!-- Subtle ambient blueprint background -->
+  <canvas id="bg-canvas" aria-hidden="true"></canvas>
+  <div class="ambient-glow glow-a" aria-hidden="true"></div>
+  <div class="ambient-glow glow-b" aria-hidden="true"></div>
+
+  <!-- Header Navigation -->
+  <header class="site-header" id="top">
+    <div class="container nav-inner">
+      <a href="#top" class="brand" aria-label="Priyanshu Kumar Home">
+        <span class="brand-mark" aria-hidden="true"></span>
+        <span class="brand-text brand-yellow">PRIYANSHU KUMAR</span>
+      </a>
+
+      <nav class="nav-links" id="nav-links" aria-label="Primary navigation">
+        <a href="#games" class="nav-link">Games</a>
+        <a href="#other-work" class="nav-link">Other Work</a>
+        <a href="#skills" class="nav-link">Skills</a>
+        <a href="#tools" class="nav-link">Tools</a>
+        <a href="#about" class="nav-link">About</a>
+        <a href="#contact" class="nav-link">Contact</a>
+        <a href="https://priyanshu9003.itch.io/" target="_blank" rel="noopener noreferrer" class="btn btn-primary btn-sm nav-cta">
+          itch.io <span aria-hidden="true">↗</span>
+        </a>
+      </nav>
+
+      <button class="menu-toggle" id="menu-toggle" aria-label="Toggle navigation menu" aria-expanded="false" aria-controls="nav-links">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </header>
+
+  <main>
+    <!-- Hero Section -->
+    <section class="hero">
+      <div class="container hero-grid">
+        <div class="hero-copy">
+          <div class="eyebrow">
+            <span class="status-dot" aria-hidden="true"></span>
+            <span id="hero-eyebrow">SOLO GAME DEVELOPER  ·  UNREAL ENGINE 5.7</span>
+          </div>
+
+          <h1 class="hero-title">
+            <span id="hero-name" class="hero-name-yellow">Priyanshu Kumar</span>
+            <span class="hero-subline" id="hero-subline">Building playable worlds, one prototype at a time.</span>
+          </h1>
+
+          <p class="hero-bio" id="hero-bio">
+            Hii, I'm Priyanshu Kumar, a passionate game developer learning and building games in Unreal Engine 5.
+          </p>
+
+          <div class="hero-actions">
+            <a href="#games" class="btn btn-primary">
+              Explore Games <span aria-hidden="true">↓</span>
+            </a>
+            <a href="https://priyanshu9003.itch.io/" target="_blank" rel="noopener noreferrer" class="btn btn-ghost">
+              Visit itch.io <span aria-hidden="true">↗</span>
+            </a>
+          </div>
+
+          <div class="stats-strip" id="stats-strip" aria-label="Developer overview">
+            <!-- Rendered by script.js -->
+          </div>
+        </div>
+
+        <!-- Featured Game Showcase Deck -->
+        <div class="hero-showcase" aria-label="Featured games showcase">
+          <div class="showcase-frame" id="showcase-frame">
+            <div class="showcase-media-wrap">
+              <img id="showcase-img" src="" alt="" class="showcase-img" />
+              <div class="showcase-vignette" aria-hidden="true"></div>
+              <div class="showcase-badges">
+                <span class="pill pill-accent" id="showcase-platform">Windows</span>
+                <span class="pill pill-glass" id="showcase-genre">Shooter</span>
+              </div>
+              <button class="showcase-play" id="showcase-play-btn" type="button" aria-label="Watch trailer">
+                <svg viewBox="0 0 24 24" width="18" height="18" fill="currentColor" aria-hidden="true">
+                  <path d="M8 5v14l11-7z" />
+                </svg>
+                <span>Trailer</span>
+              </button>
+            </div>
+
+            <div class="showcase-body">
+              <div class="showcase-meta">
+                <span class="mono-label" id="showcase-index">01 / 04</span>
+                <span class="mono-label" id="showcase-engine">Unreal Engine 5.7</span>
+              </div>
+              <h2 class="showcase-title" id="showcase-title">Deadspan</h2>
+              <p class="showcase-tagline" id="showcase-tagline"></p>
+              <div class="showcase-controls">
+                <button class="btn btn-sm btn-primary" id="showcase-details-btn" type="button">
+                  Inspect Build
+                </button>
+                <a class="btn btn-sm btn-ghost" id="showcase-itch-link" href="#" target="_blank" rel="noopener noreferrer">
+                  itch.io ↗
+                </a>
+              </div>
+            </div>
+          </div>
+
+          <div class="showcase-tabs" id="showcase-tabs" role="tablist" aria-label="Switch featured game">
+            <!-- Rendered by script.js -->
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Games Gallery Section -->
+    <section class="section" id="games">
+      <div class="container">
+        <div class="section-head">
+          <div>
+            <p class="section-kicker">PLAYABLE CATALOG</p>
+            <h2 class="section-title">Released Prototypes</h2>
+            <p class="section-desc">All four builds pulled straight from my <a href="https://priyanshu9003.itch.io/" target="_blank" rel="noopener noreferrer" class="inline-link">itch.io page</a> — inspect screenshots, controls, and gameplay trailers.</p>
+          </div>
+          <div class="filter-bar" id="filter-bar" role="group" aria-label="Filter games">
+            <!-- Rendered by script.js -->
+          </div>
+        </div>
+
+        <div class="games-grid" id="games-grid">
+          <!-- Rendered by script.js -->
+        </div>
+      </div>
+    </section>
+
+    <!-- Other Work Section -->
+    <section class="section section-alt" id="other-work">
+      <div class="container">
+        <div class="section-head narrow">
+          <div>
+            <p class="section-kicker">OTHER WORK</p>
+            <h2 class="section-title">Beyond Game Prototypes</h2>
+            <p class="section-desc">Interactive 3D and web engineering work built during my final year at Rajkiya Engineering College.</p>
+          </div>
+        </div>
+
+        <div class="other-work-list" id="other-work-list">
+          <!-- Rendered by script.js -->
+        </div>
+      </div>
+    </section>
+
+    <!-- UE5 Craft & Skills Section -->
+    <section class="section" id="skills">
+      <div class="container">
+        <div class="section-head narrow">
+          <div>
+            <p class="section-kicker">BLUEPRINT PIPELINE</p>
+            <h2 class="section-title">Engine & Craft</h2>
+            <p class="section-desc">Tools, systems, and design areas demonstrated across my shipped Windows and Android prototypes.</p>
+          </div>
+        </div>
+
+        <div class="blueprint-grid" id="skills-grid">
+          <!-- Rendered by script.js -->
+        </div>
+      </div>
+    </section>
+
+    <!-- Tools Familiar With Section -->
+    <section class="section section-alt" id="tools">
+      <div class="container">
+        <div class="section-head narrow">
+          <div>
+            <p class="section-kicker">WORKFLOW STACK</p>
+            <h2 class="section-title">Tools Familiar With</h2>
+            <p class="section-desc">Engines, asset pipelines, version control, and build tools I work with while creating games.</p>
+          </div>
+        </div>
+
+        <div class="tools-grid" id="tools-grid">
+          <!-- Rendered by script.js -->
+        </div>
+      </div>
+    </section>
+
+    <!-- About Section -->
+    <section class="section" id="about">
+      <div class="container about-grid about-grid-balanced">
+        <div class="about-copy">
+          <p class="section-kicker">ABOUT THE DEVELOPER</p>
+          <h2 class="section-title">Unreal Engine 5 &amp; Gameplay Programming.</h2>
+          <div id="about-paragraphs" class="about-text">
+            <!-- Rendered by script.js -->
+          </div>
+        </div>
+
+        <div class="about-card">
+          <div class="about-card-row">
+            <span class="mono-label">DEVELOPER</span>
+            <span class="about-val">Priyanshu Kumar</span>
+          </div>
+          <div class="about-card-row">
+            <span class="mono-label">EDUCATION</span>
+            <span class="about-val">Final-Year B.Tech IT · Rajkiya Engineering College</span>
+          </div>
+          <div class="about-card-row">
+            <span class="mono-label">LOOKING FOR</span>
+            <span class="about-val">Gameplay Programmer Role</span>
+          </div>
+          <div class="about-card-row">
+            <span class="mono-label">ENGINE &amp; WORKFLOW</span>
+            <span class="about-val">Unreal Engine 5.7 · Blueprints</span>
+          </div>
+          <div class="about-card-row">
+            <span class="mono-label">PROGRAMMING</span>
+            <span class="about-val">C++ Fundamentals</span>
+          </div>
+          <div class="about-card-row">
+            <span class="mono-label">PLATFORMS</span>
+            <span class="about-val">Windows Desktop · Android APK</span>
+          </div>
+          <div class="about-card-row">
+            <span class="mono-label">EMAIL</span>
+            <span class="about-val" id="about-email-val"></span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Contact / Call to Action Section -->
+    <section class="section" id="contact">
+      <div class="container">
+        <div class="cta-panel">
+          <div class="cta-content">
+            <p class="section-kicker">PLAY · FEEDBACK · CONNECT</p>
+            <h2 class="cta-title">Want to test the latest builds or team up?</h2>
+            <p class="cta-desc">
+              Every prototype is free to download on itch.io. Jump in, test the feel, leave a comment with your high score or feedback, or follow for the next Unreal Engine 5 experiment.
+            </p>
+            <div class="cta-actions">
+              <a href="https://priyanshu9003.itch.io/" target="_blank" rel="noopener noreferrer" class="btn btn-primary">
+                Follow Priyanshu Kumar on itch.io <span aria-hidden="true">↗</span>
+              </a>
+              <button type="button" class="btn btn-ghost" id="copy-itch-btn">
+                Copy itch.io Link
+              </button>
+            </div>
+            <div class="social-row" id="social-row" aria-label="Social links">
+              <!-- Optional social links populated from games.js -->
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <p class="footer-copy">© <span id="year">2026</span> <strong>Priyanshu Kumar</strong> · Built with Unreal Engine 5 passion.</p>
+      <div class="footer-links">
+        <a href="#top">Back to top ↑</a>
+        <a href="https://priyanshu9003.itch.io/" target="_blank" rel="noopener noreferrer">itch.io</a>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Game Detail Modal -->
+  <div class="modal-backdrop" id="game-modal" role="dialog" aria-modal="true" aria-labelledby="modal-title" hidden>
+    <div class="modal-shell">
+      <button class="modal-close" id="modal-close" type="button" aria-label="Close game details">
+        <svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round">
+          <path d="M18 6L6 18M6 6l12 12" />
+        </svg>
+      </button>
+
+      <div class="modal-banner">
+        <img id="modal-banner-img" src="" alt="" />
+        <div class="modal-banner-scrim" aria-hidden="true"></div>
+        <div class="modal-banner-content">
+          <div class="modal-badges" id="modal-badges"></div>
+          <h2 class="modal-title" id="modal-title"></h2>
+          <p class="modal-tagline" id="modal-tagline"></p>
+        </div>
+      </div>
+
+      <div class="modal-toolbar">
+        <div class="modal-tabs" role="tablist" aria-label="Game details tabs">
+          <button class="modal-tab is-active" role="tab" aria-selected="true" data-tab="overview" type="button">Overview</button>
+          <button class="modal-tab" role="tab" aria-selected="false" data-tab="trailer" type="button">Trailer</button>
+          <button class="modal-tab" role="tab" aria-selected="false" data-tab="screenshots" type="button">Screenshots <span id="modal-shot-count" class="tab-count"></span></button>
+          <button class="modal-tab" role="tab" aria-selected="false" data-tab="controls" type="button">Controls & Specs</button>
+        </div>
+        <a id="modal-itch-btn" href="#" target="_blank" rel="noopener noreferrer" class="btn btn-primary btn-sm">
+          Download on itch.io ↗
+        </a>
+      </div>
+
+      <div class="modal-body" id="modal-body">
+        <!-- Populated dynamically by script.js -->
+      </div>
+    </div>
+  </div>
+
+  <!-- Screenshot Lightbox -->
+  <div class="lightbox" id="lightbox" role="dialog" aria-modal="true" aria-label="Screenshot viewer" hidden>
+    <button class="lightbox-close" id="lightbox-close" type="button" aria-label="Close screenshot viewer">
+      <svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round">
+        <path d="M18 6L6 18M6 6l12 12" />
+      </svg>
+    </button>
+    <button class="lightbox-nav lightbox-prev" id="lightbox-prev" type="button" aria-label="Previous screenshot">‹</button>
+    <figure class="lightbox-figure">
+      <img id="lightbox-img" src="" alt="" />
+      <figcaption class="lightbox-caption">
+        <span id="lightbox-caption-text"></span>
+        <span id="lightbox-counter" class="mono-label"></span>
+      </figcaption>
+    </figure>
+    <button class="lightbox-nav lightbox-next" id="lightbox-next" type="button" aria-label="Next screenshot">›</button>
+  </div>
+
+  <!-- Toast Notification -->
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+  <script src="games.js"></script>
+  <script src="script.js"></script>
+</body>
+</html>
